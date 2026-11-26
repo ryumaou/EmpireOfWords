@@ -167,7 +167,7 @@ def choose_key(ref: str, by_key: dict[EntryKey,Entry], by_gloss: dict[str,list[E
     # POS-qualified reference, e.g. paint:v or copper:adj.
     if ":" in ref:
         g,p = ref.rsplit(":",1)
-        k = EntryKey(g.strip(), p.strip())
+        k = type(current)(g.strip(), p.strip())
         if k in by_key: return k
     candidates = by_gloss.get(ref, [])
     if not candidates:

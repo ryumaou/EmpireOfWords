@@ -1,0 +1,34 @@
+# Selected Old English word forms.
+# Sources: Beowulf text edited by Benjamin Slade (CC BY 4.0),
+# https://heorot.dk/beowulf-rede-text.html
+# Spellings cross-checked against Old English Core Vocabulary, University of St Andrews:
+# https://www.st-andrews.ac.uk/~cr30/vocabulary/index.htm
+# This is a word-shape source, not a comprehensive lexicon.
+Hwæt Gárdena géardagum þéodcyninga þrym gefrúnon æþelingas ellen fremedon
+Scyld Scéfing sceaþena þréatum monegum mægþum meodosetla egsode Eorle
+syððan aérest wearð féasceaft funden frófre gebád weox wolcnum weorðmyndum
+aéghwylc ymbsittendra hronráde hýran scolde gomban gyldan gód cyning
+eafera æfter cenned geong geardum folce fyrenðearfe ongeat aldorléase
+lange hwíle líffréä wuldres wealdend woroldáre forgeaf Béowulf bréme
+blaéd wíde sprang Scedelandum sceal guma gewyrcean fromum feohgiftum
+fæder bearme ylde gewunigen wilgesíþas wíg cume léode gelaésten lofdaédum
+gehwaére geþéön gescæphwíle felahrór féran fréan waére ætbaéron brimes
+faroðe swaése gesíþas selfa bæd þenden wordum wéold wine Scyldinga
+léof landfruma áhte þaér hýðe stód hringedstefna ísig útfús fær
+álédon léofne þéoden béaga bryttan scipes maérne mæste mádma fela
+feorwegum frætwa gelaéded cýmlícor céol gegyrwan hildewaépnum heaðowaédum
+billum byrnum bearme læg mænigo flódes aéht feor gewítan lácum téodan
+þéodgestréonum dydon frumsceafte forð onsendon aénne ýðe umborwesende
+ásetton segen gyldenne héah héafod léton holm beran géafon gársecg geómor sefa
+abutan acennan acwellan adl agen aglæca ahwær alimpan alyfan andgit andsaca
+andswarian andwlita anfeald anfloga angel anginn anhaga anlicnes anræd
+anwealda arleas arlice arod arweorþe astyrian atol attor awiht axian
+æcer æfen æfter æghwa æghwær ægþer æht ælc ælfscyne ælmesse æmettig
+ænig æppel ærende ærest ærnan æsc æscplega æscrof ætgædere ætsomne
+ætywan æþele æþeling baldlice bana banhus banloca bærnan beacen beadu
+beadurinc beag beaggyfa bealdor bealu beam bearm bearn bearu bebeodan gebed
+bedælan begen begeondan begietan beginnan beheafdian behreowsian benn beon
+beor beorg beorgan beorht beorn beot beran berstan beswican gebetan betweox
+bidan biddan gebiddan bigong bill bisgu blac blawan blæc blæd bletsian
+blod boc bocere bocfell bocland bocstæf bodian bolster broga broþor brucan
+brun brytta bricg brim

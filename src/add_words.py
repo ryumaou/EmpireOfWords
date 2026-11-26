@@ -33,10 +33,10 @@ def rewrite_dictionary(pkg:Path, lexicon:list[dict], daughter:bool=False):
             with lp.open(encoding='utf-8',newline='') as f:
                 for row in csv.DictReader(f): lineage[(row.get('English',''),row.get('POS',''))]=row
         with path.open('w',encoding='utf-8',newline='') as f:
-            w=csv.writer(f); w.writerow(['English','POS','Generated','Type','Derivation','Parent Form','Inheritance','Sound Changes','Origin Language'])
+            w=csv.writer(f); w.writerow(['English','POS','Generated','Type','Derivation','Parent Form','Inheritance','Sound Changes','Origin Language','Donor Language','Donor Form','Donor SHA256'])
             for x in lexicon:
                 row=lineage.get((x.get('gloss',''),x.get('pos','')),{})
-                w.writerow([x.get('gloss',''),x.get('pos',''),x.get('form',''),'derived' if x.get('derivation') else 'root',x.get('derivation') or '',row.get('Parent Form',''),row.get('Status',''),row.get('Changes',''),row.get('Origin Language','')])
+                w.writerow([x.get('gloss',''),x.get('pos',''),x.get('form',''),'derived' if x.get('derivation') else 'root',x.get('derivation') or '',row.get('Parent Form',''),row.get('Status',''),row.get('Changes',''),row.get('Origin Language',''),row.get('Donor Language',''),row.get('Donor Form',''),row.get('Donor SHA256','')])
     else:
         with path.open('w',encoding='utf-8',newline='') as f:
             w=csv.writer(f); w.writerow(['English','POS','Generated','Type','Derivation'])
@@ -47,7 +47,7 @@ def update_daughter_lineage(pkg:Path, additions:list[dict], language_name:str):
     if path.exists():
         with path.open(encoding='utf-8',newline='') as f: rows=list(csv.DictReader(f))
     # Normalize older daughter packages to the new origin-aware schema.
-    fields=['English','POS','Parent Form','Daughter Form','Status','Changes','Origin Language']
+    fields=['English','POS','Parent Form','Daughter Form','Status','Changes','Origin Language','Donor Language','Donor Form','Donor SHA256']
     existing={(r.get('English',''),r.get('POS','')) for r in rows}
     parent_origin=''
     try:

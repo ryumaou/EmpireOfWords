@@ -16,6 +16,36 @@ The source text supplies character patterns for new words; the vocabulary file s
 python -B src/build_language.py --language-name MyLanguage --source data/magic.txt --vocabulary vocabulary/MagicVocabulary.txt --grammar-family naturalistic --seed 12345
 ```
 
+For Japanese, Mandarin, or Tibetan-inspired word shapes, select one of the curated Romanized sources:
+
+```sh
+python -B src/build_language.py --language-name JapaneseInspired --source data/japanese-romanized.txt --vocabulary vocabulary/MagicVocabulary.txt --grammar-family japanese --max-root 9 --seed 12345
+python -B src/build_language.py --language-name MandarinInspired --source data/mandarin-romanized.txt --vocabulary vocabulary/MagicVocabulary.txt --grammar-family sino-tibetan --max-root 9 --seed 12345
+python -B src/build_language.py --language-name TibetanInspired --source data/tibetan-romanized.txt --vocabulary vocabulary/MagicVocabulary.txt --grammar-family sino-tibetan --max-root 9 --seed 12345
+```
+
+These sources use one short word per line so the character model learns word endings instead of joining phrases. The Japanese file uses plain-vowel Hepburn-style spelling; the Mandarin file uses tone-free Pinyin (and plain `u` where Pinyin uses `ü`); the Tibetan file uses an approximate spoken-style spelling rather than written Tibetan transliteration. `--max-root 9` reduces mid-word truncation, especially for Japanese and Tibetan. The generator still works character by character, so it cannot enforce syllable structure, Mandarin tones, or exact pronunciation. The older `japanese-m.txt`, `japanese-f.txt`, `chinese.txt`, and `tibetan-sanitizied.txt` remain available for existing builds.
+
+Other real-world sources have curated `data/<name>-romanized.txt` alternatives for Arabic, Assyrian, Egyptian, Hindi, Indonesian, Jaqaru, Kakadu, Malay, Maori, Mongolian, Sumerian, Swahili, Tamil, Thai, and Turkish. Use them in the same way, for example:
+
+```sh
+python -B src/build_language.py --language-name SwahiliInspired --source data/swahili-romanized.txt --vocabulary vocabulary/MagicVocabulary.txt --max-root 10 --seed 12345
+python -B src/curate_romanized_corpora.py --check
+```
+
+These files retain short, distinct Latin-letter words from the archived inputs and remove punctuation, duplicates, obvious intrusions, and long joined forms. The curation script can regenerate them from the original files. The Assyrian, Egyptian, Sumerian, and Kakadu sources contain historical transcriptions or name lists; treat their output as broad inspiration, not a reconstruction of speech. The two-character generator can still produce unattested word shapes.
+
+The remaining European and invented-world sources also have curated alternatives. For example, use `data/basque-romanized.txt`, `data/dwarvish2-romanized.txt`, or `data/palanisource-romanized.txt` with `--source` and `--max-root 10`. Numbered and named variants remain separate; related male/female name lists are combined. The script normalizes accented Latin vowels before filtering, which matters for `PalaniSource.txt`. Its `--check` mode verifies all generated alternatives against the archived inputs. `rokuganiwords2.txt` is the sole exception: it contains only one- and two-vowel fragments, so use `data/rokuganiwords-romanized.txt` for that source family.
+
+For historical English-inspired roots, choose Old English or Middle English explicitly:
+
+```sh
+python -B src/build_language.py --language-name OldEnglishInspired --source data/old-english-romanized.txt --vocabulary vocabulary/MagicVocabulary.txt --grammar-family germanic --min-root 4 --max-root 10 --seed 12345
+python -B src/build_language.py --language-name MiddleEnglishInspired --source data/middle-english-romanized.txt --vocabulary vocabulary/MagicVocabulary.txt --grammar-family germanic --min-root 4 --max-root 10 --seed 12345
+```
+
+The Old English source selects historical forms from [Beowulf](https://heorot.dk/beowulf-rede-text.html) and checks spelling against [St Andrews' Old English vocabulary](https://www.st-andrews.ac.uk/~cr30/vocabulary/index.htm); the curation converts `þ` and `ð` to `th`, `æ` to `ae`, and removes vowel accents for ASCII generation. The Middle English source combines the archived Chaucer-based `mid-english.txt` with forms from the public-domain [Piers Plowman prologue](https://en.wikisource.org/wiki/Piers_Ploughman_(Wright)/Prologue). These are spelling-pattern sources, not reconstructions of historical pronunciation.
+
 The package is written to `output/MyLanguage/`. Select a grammar profile with `--grammar-family` or override individual choices such as `--word-order SOV`, `--cases 5`, and `--morphophonemics none`. Run `python -B src/build_language.py --help` for all options.
 
 To include another vocabulary file or seed words needed by a sentence collection during creation:
@@ -75,6 +105,14 @@ python -B src/generate_daughter.py --parent output/MyLanguage --language-name Da
 ```
 
 Profiles are `conservative`, `balanced`, and `divergent`. You can also set `--sound-rules`, `--lexical-replacement`, and `--grammar-drift`. Generate multiple daughters from one parent to create branches.
+
+To borrow words from a neighboring language package:
+
+```sh
+python -B src/generate_daughter.py --parent output/MyLanguage --neighbor output/RelatedLanguage --borrowing-rate 0.05 --language-name ContactDaughter --seed 24680
+```
+
+Repeat `--neighbor` to offer several donors. The borrowing rate is a fraction of roots left after local lexical replacement; borrowing requires an exact English gloss and part-of-speech match in a neighbor. The actual count can be lower when no donor matches or every adapted form collides with an existing word. Available donors are chosen with the seed. New loans receive simple spelling repairs for letters absent from the inherited daughter vocabulary, then words derived from changed roots are rebuilt. `lineage.csv` records the donor language, original donor form, and donor package hash. If no neighbor or borrowing rate is supplied, no loans are added.
 
 ## Generate names
 

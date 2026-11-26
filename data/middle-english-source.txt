@@ -1,0 +1,14 @@
+# Selected Middle English forms from the public-domain Piers Plowman prologue
+# (Wright edition): https://en.wikisource.org/wiki/Piers_Ploughman_(Wright)/Prologue
+# Kept separate from the existing Chaucer-based mid-english.txt.
+somer seson softe sonne shoop shroudes sheep weere habite heremite
+unholy werkes wente wide world wondres here morwenynge Malverne hilles
+bifel ferly fairye thoghte wery forwandred reste brood bank bournes syde
+lenede loked watres slombred slepyng sweyed murye thanne meten merveillous
+swevene wildernesse wiste nevere biheeld eest heigh tour toft trieliche
+ymaked deep dale bynethe dongeon therinne depe diches derke dredfulle
+sighte fair feeld folk fond bitwene alle manere meene riche werchynge
+wandrynge asketh somme putten plough pleiden selde settynge sowynge
+swonken harde wonnen wastours glotonye destruyeth pride apparailed
+therafter contenaunce clothynge comen degised preires penaunces manye
+oure lyveden streyte hevene blisse ancres heremites holden hire selles
