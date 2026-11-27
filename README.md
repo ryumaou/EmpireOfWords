@@ -46,6 +46,15 @@ python -B src/build_language.py --language-name MiddleEnglishInspired --source d
 
 The Old English source selects historical forms from [Beowulf](https://heorot.dk/beowulf-rede-text.html) and checks spelling against [St Andrews' Old English vocabulary](https://www.st-andrews.ac.uk/~cr30/vocabulary/index.htm); the curation converts `þ` and `ð` to `th`, `æ` to `ae`, and removes vowel accents for ASCII generation. The Middle English source combines the archived Chaucer-based `mid-english.txt` with forms from the public-domain [Piers Plowman prologue](https://en.wikisource.org/wiki/Piers_Ploughman_(Wright)/Prologue). These are spelling-pattern sources, not reconstructions of historical pronunciation.
 
+The `data/lexiseed-*-romanized.txt` files convert all 13 lexicons from the sibling `lexiseed-main/src/data/proto` directory (excluding its registry `index.js`). Each corpus uses only ancestor `words[*].f` forms; gaps, affixes, and daughter validation forms are not mixed into the word source. For example:
+
+```sh
+python -B src/build_language.py --language-name JaponicAncestorInspired --source data/lexiseed-protojaponic-romanized.txt --vocabulary vocabulary/MagicVocabulary.txt --grammar-family japanese --max-root 10 --seed 12345
+python -B src/import_lexiseed_proto.py --source-dir ../lexiseed-main/src/data/proto --check
+```
+
+The conversion maps source sound segments to approximate ASCII spellings, doubles long vowels, and drops stress and tone. See `src/import_lexiseed_proto.py` for the exact mapping and `data/lexiseed-proto-sources.json` for each source module's hash, cited URLs, and licences. These corpora supply word-shape inspiration, not exact historical pronunciations.
+
 The package is written to `output/MyLanguage/`. Select a grammar profile with `--grammar-family` or override individual choices such as `--word-order SOV`, `--cases 5`, and `--morphophonemics none`. Run `python -B src/build_language.py --help` for all options.
 
 To include another vocabulary file or seed words needed by a sentence collection during creation:

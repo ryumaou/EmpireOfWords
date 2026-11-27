@@ -1,0 +1,1930 @@
+{
+  "greek": {
+    "distinct_ascii_forms": 257,
+    "forms": 260,
+    "module": "lexiseed-main/src/data/proto/greek.js",
+    "sha256": "7d6b6d8f7c707f69e7d51af5158cdc9f694c7904cfc9d282ee268d9dbc70b89f",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Ancient_Greek_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Greek_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/ψωμί"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Ancient_Greek_lemmas"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/w/api.php?action=query&prop=revisions&titles=ὀμμάτιον|ὀψάριον|ὠτίον|κυνηγός|πολεμιστής|πρωΐ|ποτήριον|χόρτος|μάχαιρα"
+      }
+    ]
+  },
+  "latin": {
+    "distinct_ascii_forms": 257,
+    "forms": 260,
+    "module": "lexiseed-main/src/data/proto/latin.js",
+    "sha256": "86223ee2e7979b719fabb52ec78008a971653172898bfc4568ab4b12d55bce37",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Latin_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Romance_Swadesh_lists"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/caballus"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/manducare"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Latin_lemmas"
+      }
+    ]
+  },
+  "middlechinese": {
+    "distinct_ascii_forms": 212,
+    "forms": 238,
+    "module": "lexiseed-main/src/data/proto/middlechinese.js",
+    "sha256": "291307f68cdefb8ec844f638d1f0bed3c2ccbb3678f44453a5938773333b58de",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Module:ltc-pron"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Template:zh-pron"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/一"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/七"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/三"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/不"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/之"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/九"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/乳"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/二"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/五"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/人"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/今"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/以"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/但"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/何"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/作"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/來"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/兄"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/八"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/六"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/兵"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/其"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/再"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/冬"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/冷"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/刀"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/劍"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/力"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/勞"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/十"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/千"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/升"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/卵"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/去"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/及"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/友"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/取"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/口"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/名"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/后"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/否"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/告"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/呼"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/和"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/哭"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/四"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/因"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/國"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/土"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/坐"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/城"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/墓"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/夏"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/夕"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/多"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/夜"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/夢"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/大"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/天"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/女"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/好"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/姊"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/子"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/學"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/宇"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/安"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/客"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/寫"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/寺"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/小"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/少"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/屋"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/山"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/島"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/市"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/師"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/常"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/年"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/廿"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/強"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/彼"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/待"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/得"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/從"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/心"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/思"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/悲"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/惡"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/愛"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/懼"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/成"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/我"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/或"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/戰"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/手"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/持"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/教"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/敵"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/新"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/於"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/日"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/明"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/星"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/昨"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/是"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/時"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/智"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/暗"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/書"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/月"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/有"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/朝"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/村"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/杯"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/林"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/樂"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/樹"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/欲"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/歌"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/此"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/歸"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/死"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/殺"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/母"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/民"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/水"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/求"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/汝"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/河"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/治"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/法"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/活"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/流"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/海"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/淚"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/深"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/游"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/湖"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/滿"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/火"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/然"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/照"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/熊"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/熱"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/燒"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/父"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/牛"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/物"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/狗"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/狼"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/獵"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/王"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/甚"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/生"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/田"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/男"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/畏"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/白"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/百"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/皆"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/皮"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/真"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/眼"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/睡"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/知"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/短"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/石"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/神"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/立"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/笑"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/築"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/綠"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/美"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/老"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/耳"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/聖"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/聽"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/肉"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/腳"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/與"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/舌"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/舞"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/船"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/花"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/若"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/草"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/落"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/葉"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/蛇"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/血"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/行"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/見"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/言"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/記"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/語"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/說"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/誰"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/讀"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/貓"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/負"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/買"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/賢"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/赤"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/走"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/路"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/近"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/速"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/道"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/遠"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/酒"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/重"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/金"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/鐵"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/長"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/門"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/閉"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/開"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/雨"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/雪"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/雲"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/靈"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/青"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/頭"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/風"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/飛"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/食"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/飲"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/餅"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/馬"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/骨"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/高"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/髮"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/鬥"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/魚"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/鳥"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/鹽"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/黑"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/鼻"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/齒"
+      }
+    ]
+  },
+  "protobantu": {
+    "distinct_ascii_forms": 150,
+    "forms": 168,
+    "module": "lexiseed-main/src/data/proto/protobantu.js",
+    "sha256": "290668066553dcf0cf9bc40d6c9bfc8ffe9f08829fbb77ad977dcf9635ba2ac2",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Bantu_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Proto-Bantu_lemmas"
+      }
+    ]
+  },
+  "protoceltic": {
+    "distinct_ascii_forms": 205,
+    "forms": 206,
+    "module": "lexiseed-main/src/data/proto/protoceltic.js",
+    "sha256": "36850c3913ee09e69ab86bf8b342ff825d008b7e1ef750a3dc48767181fc46d0",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Celtic_Swadesh_lists"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Proto-Celtic_lemmas"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Celtic/wiros"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Celtic/bereti"
+      }
+    ]
+  },
+  "protogermanic": {
+    "distinct_ascii_forms": 240,
+    "forms": 241,
+    "module": "lexiseed-main/src/data/proto/protogermanic.js",
+    "sha256": "41123fb8e851719bfb617c60aec7fc003d3794db9af3ec26c310841f85a4653b",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Germanic_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Proto-Germanic_lemmas"
+      }
+    ]
+  },
+  "protojaponic": {
+    "distinct_ascii_forms": 148,
+    "forms": 167,
+    "module": "lexiseed-main/src/data/proto/protojaponic.js",
+    "sha256": "6376d4f9e13c2dc1eed9601a899552f1afea5858795f1dfbda7b5864337710c5",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Proto-Japonic_lemmas"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Proto-Ryukyuan_lemmas"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/-i"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/-nka"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/-nu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/-u"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/a"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/aka"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/amai"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ani"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ania"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ank-a-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ar-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/arik-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/asa"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/asi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/atu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/awo"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/entu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/enu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/i-ka"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ik-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ima"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/inəti"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ip-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/isoi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/itu_~_etu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/iwo"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/k-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kai"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kak-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kamui"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kanpu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kansai"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kapa"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/katana"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kepu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kik-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kinəpu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kora"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kumo"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kuni"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kup-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kur-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kura"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kuro"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kusa"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kutui"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kə-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kəi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kəkənə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kəkərə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kərəs-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kətə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kətənpa"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ma"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mai"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mat-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mata"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mentu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mi-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mimi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mita"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/miti"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/munai"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mura"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mənə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mərə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/məsi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mət-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/n-anu-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/na"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/namita"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/nana"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/nanka"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/nar-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/natu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/nenpur-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ni"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/nipi-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/nə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/nəm-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/omi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/onpo-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ota"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/pa"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/paimpi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/paka"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/pana"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/panas-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/panta"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/papa"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/patakai"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/paya"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/pi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/pikar-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/pitə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/poi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/pone"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/puka"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/punai"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/puru"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/puta"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/puyu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/pəsi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sakai"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sanpusi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sima"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sin-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sipo"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sir-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/siro-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sisi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sita"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sora"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/suk-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/su⁽ⁿ⁾susi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/tai"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/taka-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/tama"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/tera"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ti"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/tika"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/tikara"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/titi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/to"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/tukui"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/tukur-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/tuyə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/tə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/təki"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/təmə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/tənp-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/təpə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/təri"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/təsi"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/təwə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/uma"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ura"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/uw-a-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/wa"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/waka"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/warə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/wo"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/wo-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/wosam-a-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ya"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/yak-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/yama"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/yoki"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/yoru"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/yupu"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/yə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/yəy"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/əpə"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/ət-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/əyənk-"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/‹u,o›si"
+      }
+    ]
+  },
+  "protopolynesian": {
+    "distinct_ascii_forms": 122,
+    "forms": 127,
+    "module": "lexiseed-main/src/data/proto/protopolynesian.js",
+    "sha256": "0c136ae444dc36907de3f98824a3e7379758402a616246fc97f09ffab42f3133",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Proto-Polynesian_lemmas"
+      },
+      {
+        "licence": "CC BY 4.0",
+        "url": "https://github.com/lexibank/abvd"
+      }
+    ]
+  },
+  "protosemitic": {
+    "distinct_ascii_forms": 249,
+    "forms": 250,
+    "module": "lexiseed-main/src/data/proto/protosemitic.js",
+    "sha256": "8b6cf7561c0e0b455f545191936b16c03971cb834d3af2f1c265b1678c7a99d4",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Semitic_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Semitic_stems"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Arabic_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Semitic_Swadesh_lists"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Proto-Semitic_lemmas"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Arabic_lemmas"
+      }
+    ]
+  },
+  "protoslavic": {
+    "distinct_ascii_forms": 241,
+    "forms": 246,
+    "module": "lexiseed-main/src/data/proto/protoslavic.js",
+    "sha256": "33dc27838c7090384faeed61c6511f08eaa9ea2fde03dd335738edb8f4da3b4d",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Slavic_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Proto-Slavic_lemmas"
+      }
+    ]
+  },
+  "prototurkic": {
+    "distinct_ascii_forms": 203,
+    "forms": 207,
+    "module": "lexiseed-main/src/data/proto/prototurkic.js",
+    "sha256": "06672b6b4a8c94cebae668b35831d588ea46acd2d76743a2feb6f249311fabb2",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Proto-Turkic_lemmas"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Turkic_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Turkish_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Kazakh_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Yakut_Swadesh_list"
+      }
+    ]
+  },
+  "protouralic": {
+    "distinct_ascii_forms": 150,
+    "forms": 151,
+    "module": "lexiseed-main/src/data/proto/protouralic.js",
+    "sha256": "d2b2b7fe44b7efa62de76f73fd3caa4d163f4e0cb5e523a53fff39be50cb6750",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Proto-Uralic_lemmas"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Uralic_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Proto-Finnic_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Finnish_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Hungarian_Swadesh_list"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Estonian_Swadesh_list"
+      }
+    ]
+  },
+  "sanskrit": {
+    "distinct_ascii_forms": 247,
+    "forms": 254,
+    "module": "lexiseed-main/src/data/proto/sanskrit.js",
+    "sha256": "1a217a042b0907251c66ffcafecadaa21a59ae860034db71b57bf6295b153fcf",
+    "sources": [
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Appendix:Indo-Aryan_Swadesh_lists"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/Category:Sanskrit_lemmas"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/मार्ग"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/पत्त्र"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/घोटक"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/प्रस्तर"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/पानीय"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/भगिनी"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/दुग्ध"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/पुराण"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/छदिस्"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/श्मशान"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/प्रेमन्"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/अपूप"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/श्याम"
+      },
+      {
+        "licence": "CC BY-SA 4.0",
+        "url": "https://en.wiktionary.org/wiki/बलिन्"
+      }
+    ]
+  }
+}
